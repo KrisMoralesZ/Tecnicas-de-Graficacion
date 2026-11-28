@@ -1,20 +1,25 @@
 from ursina import *
+
 app = Ursina()
+
 window.title = 'Acciones, eventos y colisiones'
 window.borderless = False
 window.fullscreen = False
+
 jugador = Entity(
 model='cube',
 color=color.azure,
 position=(-3, 0, 0),
 collider='box'
 )
+
 objetivo = Entity(
 model='cube',
 color=color.orange,
 position=(2, 0, 0),
 collider='box'
 )
+
 mensaje = Text(
 text='Usa A y D para mover el cubo',
 origin=(0, 0),
